@@ -127,6 +127,8 @@ The project uses **MySQL** and demonstrates relational database
 creation, primary and foreign key definitions, sample data insertion,
 and SQL queries to retrieve and relate information.
 
+Built during the 2rd term of the Technical Course in Computer Science, for the Databases class during my 2nd year of high school at UNIVAP.
+
 ### Technologies used
 
 -   **MySQL** --- database creation and management.
