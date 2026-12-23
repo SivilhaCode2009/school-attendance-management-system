@@ -16,6 +16,8 @@ relacional, a definição de chaves primárias e estrangeiras, a inserção
 de dados de exemplo e a elaboração de consultas SQL para recuperar e
 relacionar informações.
 
+Projeto desenvolvido no 2º bimestre do Curso Técnico em Informática, na disciplina de Banco de Dados no 2 ano do ensino médio dos colégios UNIVAP.
+
 ### Tecnologias utilizadas
 
 -   **MySQL** --- criação e gerenciamento do banco de dados.
